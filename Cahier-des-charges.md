@@ -1,29 +1,35 @@
-# Informations Générales
+# **Informations Générales**
 
-## Chef de projet
-- Konoutse Yawo
+| **Réalisation**            | **Périodes** |
+| :------------------------- | :----------- |
+| Travail collectif sur le projet |  **lundi 12 janvier** au **jeudi 29 janvier 2026**  |
+| Présentation du projet |  **vendredi 30 janvier 2026**     |
 
-## Membres du groupe
-- Perroud Thierry (chef d'équipe)
-- Vuagniaux Anthony
-- Ettouri Iman
-- Edmonds Jason
+| **Chef de projet**     |
+| :--------------------- |
+| Konoutse Yawo          |
 
-## Période de réalisation
-### réalisation:
- Du **lundi 12 janvier** au **jeudi 29 janvier 2026**  
- Rendu du journal de travail **chaque vendredi** durant ces 3 semaines
-### présentation:
- Le projet devra être présenté devant les rédacteurs du cahier des charge le **Vendredi 30 janvier 2026**
+| **Membres du groupes** |
+| :--------------------- |
+| Perroud Thierry (Chef d'équipe) |
+| Vuagniaux Anthony      |
+| Ettouri Iman           |
+| Edmonds Jason          |
 
-# Procédure:
+---
+
+# **Procédure:**
 - Réalisation d'un **travail collectif** sur la base du CDC
 - La sauvegarde et de la sécurité seront gérer **par les élèves** via github.com
 - Si malheureusement une problème grave se produit, les élèves doivent prévenir le chef de projet au plus vite
 - Le format du livrable sera choisi par le chef de projet
 
-# Titre
+---
+
+# **Titre**
 "Autopilot RC: Détection et centrage des thermiques par IA"
+
+---
 
 # Matériel et logiciel à disposition
 - Planeur RC (envergure ~2 m) + servos
@@ -32,11 +38,15 @@
 - Ordinateur compagnon : Raspberry Pi pour IA
 - Logiciels : ArduPilot (mode Soaring), Python + IA (PyTorch/TensorFlow), Mission Planner
 
+---
+
 # Prérequis
 - Bases en aéromodélisme (montage planeur)
 - Connaissances en capteurs et électronique
 - Notions de programmation (Python)
 - Respect des règles de vol (120 m max, vol à vue)
+
+---
 
 # Descriptif du projet
 ## Contexte pédagogique :
@@ -62,6 +72,8 @@ Capteurs → Contrôleur de vol → IA → Commandes servos
 ## Contraintes :
 Poids limité, autonomie batterie, respect réglementation
 
+---
+
 # Livrables
 
 - Cahier des charges (ce document)
@@ -69,6 +81,8 @@ Poids limité, autonomie batterie, respect réglementation
 - PCB pour capteurs
 - Code IA + configuration autopilot
 - Rapport de tests (vols réussis, données)
+
+---
 
 # Points techniques évalués
 
