@@ -27,73 +27,49 @@
 ---
 
 # **Titre**
-"Autopilot RC: Détection et centrage des thermiques par IA"
+"Autopilot de planeur virtuel : détection et centrage des thermiques par IA dans un simulateur de vol"
 
 ---
 
 # Matériel et logiciel à disposition
-- Planeur RC (envergure ~2 m) + servos
-- Capteurs : GPS, altimètre/baromètre, variomètre, éventuellement vitesse air
-- Contrôleur de vol : Pixhawk ou équivalent
-- Ordinateur compagnon : Raspberry Pi pour IA
-- Logiciels : ArduPilot (mode Soaring), Python + IA (PyTorch/TensorFlow), Mission Planner
+- 4 Ordinateurs
+- 1 carte graphique T400
 
 ---
 
 # Prérequis
-- Bases en aéromodélisme (montage planeur)
-- Connaissances en capteurs et électronique
-- Notions de programmation (Python)
-- Respect des règles de vol (120 m max, vol à vue)
+- Bases en vol libre (fonctionnement des thermiques).
+- Notions de programmation (Python, autres, api, sdk, etc.).
+
+---
+# **Descriptif du projet**
+##  Contexte et objectifs:
+
+### Le projet consiste à développer un agent logiciel capable de piloter un planeur dans un simulateur de vol (au choix des étudiants) afin de :
+
+- Choisir un programme de simulation, logiciel capable de simuler le vol d’un planeur, ainsi que la météo (courants ascendants, température, etc.)
+- détecter des thermiques (courants ascendants simulés),
+- Le système communique avec le simulateur via une API ou un SDK (ex : UDP, TCP, plugin, Python, etc.) pour :
+-- lire l’état du planeur (position, vitesse, vario, altitude, etc.),
+-- envoyer des commandes de pilotage (aileron, profondeur, dérive, mode autopilot)
+-- s’y centrer automatiquement,
+- optimiser le gain d’altitude et la durée de vol.
+
+### Objectif pédagogique :
+- Apprendre la gestion de projet en équipe non hétérogène
+- Favoriser la collaboration inter-niveaux
+- Mettre en pratique :
+-- Développement utilisation d’API
 
 ---
 
-# Descriptif du projet
-## Contexte pédagogique :
-Projet interdisciplinaire pour appliquer des notions en aéromodélisme, capteurs, IA, électronique embarquée.
-
-## Objectifs :
-- Détecter et exploiter les courants ascendants (thermiques) pour prolonger le vol.
-- Utiliser IA pour optimiser la trajectoire.
-- Le planeur doit détecter un thermique, entrer en cercle automatique pour monter, puis reprendre son vol.
-
-## Périmètre :
-- Phase 1 : Détection et centrage thermique avec autopilot + IA
-- Phase 2 : Autonomie énergétique (panneaux solaires)
-
-## Exigences :
-- Détection thermique fiable
-- Sécurité (retour au point de départ si problème)
-- Journalisation des données (logs)
-
-## Architecture :
-Capteurs → Contrôleur de vol → IA → Commandes servos
-
-## Contraintes :
-Poids limité, autonomie batterie, respect réglementation
-
----
-
-# Livrables
+# Livrables finaux
 
 - Cahier des charges (ce document)
 - Schéma du système
 - PCB pour capteurs
 - Code IA + configuration autopilot
 - Rapport de tests (vols réussis, données)
-
----
-
-# Points techniques évalués
-
-1. Détection correcte des thermiques
-2. Gain d’altitude en thermique
-3. Stabilité du vol en mode automatique
-4. Sécurité (retour automatique)
-5. Qualité des données enregistrées
-6. Autonomie (durée de vol)
-7. Respect des règles de vol
-8. Fiabilité du système (pas de crash)
 
 
 
